@@ -6,6 +6,9 @@
 
 Yapay zeka ajanları Türk Bayrağı'nı çizerken hep bir yerini kaçırıyor: ay biraz kaymış, yıldız ya büyük ya yamuk, kırmızı başka bir ton. Bu skill, bayrağı ve ay yıldızı ezberden değil, 2893 sayılı Türk Bayrağı Kanunu'na ekli cetveldeki ölçülerden hesaplanmış bir vektörden çizdiriyor. Kırmızı ise yasal renk değil, ekranda yaygın kullanılan bir devlet rengi. Bütün dayanaklar devlet kaynakları.
 
+> [!IMPORTANT]
+> **Kripto token yok.** Bu projenin bir coin'i ya da token'ı yok ve hiçbir zaman olmayacak. Bu projenin ya da benim adımı kullanan her token (örneğin pump.fun'da) benim değil: ben oluşturmadım, desteklemiyorum ve ondan para almıyorum. Satın almayın.
+
 ## Neler var
 
 - `skills/ay-yildiz/SKILL.md`: kurallar, ay yıldızı kalkan, rozet ya da ikon gibi başka bir tasarıma yerleştirme, animasyon ipuçları ve iş bitmeden önce bakılacak kontrol listesi.
